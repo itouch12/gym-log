@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Log</title>
+</head>
+<body>
+  <h1>Gym Log</h1>
+
+  <form id="log-form">
+    <input type="text" id="exercise" placeholder="Exercise" required>
+    <input type="number" id="weight" placeholder="Weight (kg)" min="0" step="0.5" required>
+    <input type="number" id="reps" placeholder="Reps" min="1" required>
+    <button type="submit">Add set</button>
+  </form>
+
+  <ul id="log-list"></ul>
+</body>
+</html>
