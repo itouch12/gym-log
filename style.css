@@ -30,3 +30,6 @@ button {
   font-weight: bold;
   cursor: pointer;
 }
+button:hover {
+  background: #4ade80;
+}
